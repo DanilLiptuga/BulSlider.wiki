@@ -101,7 +101,7 @@ So your final result would be like that:
 ### JS
 ```
 $(document).ready(function(){
-	let slider3 = new Slider(document.querySelector('.slider3'), {
+	let slider3 = new Slider(document.querySelector('.slider'), {
 		slidesToShow: 3,
 		slidesToChange: 1,
 		dots: true,
