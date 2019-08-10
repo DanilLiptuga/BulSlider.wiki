@@ -1,4 +1,4 @@
-# Welcome to the BulSlide!
+# Welcome to the BulSlider!
 
 To start working with slider you need to copy the main markup from index.php and include slider.js and slider.css in your project. You need to place your slides in slider-viewport and set them class "slide". Slide can be any markup: images, text, graphics, another slider etc. So the starting markup will be simillar to that:
 
