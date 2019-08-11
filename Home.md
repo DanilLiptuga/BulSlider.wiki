@@ -38,7 +38,7 @@ To start working with slider you need to copy the main markup from index.php and
 
 To initialize your slider you need to create a new variable in your js script and set "new Slider(*your slider (html object)*)" as its value, for example:
 
-`let slider = new Slider(document.querySelector('.slider');`
+`let slider = new Slider(document.querySelector('.slider'));`
 
 ***
 ## Options
