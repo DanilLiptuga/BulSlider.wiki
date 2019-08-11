@@ -38,13 +38,13 @@ To start working with slider you need to copy the main markup from index.php and
 
 To initialize your slider you need to create a new variable in your js script and set "new Slider(*your slider (html object)*)" as its value, for example:
 
-`let slider3 = new Slider(document.querySelector('.slider');`
+`let slider = new Slider(document.querySelector('.slider');`
 
 ***
 ## Options
 You can change the slider by setting options object as its second parameter. For example you need to show 3 slides and change 1 slide. In that case options object will be like that:
 
-`let slider1 = new Slider(document.querySelector('.slider'), {
+`let slider = new Slider(document.querySelector('.slider'), {
 		slidesToShow: 3,
 		slidesToChange: 1,
 	});` 
@@ -56,6 +56,20 @@ Options object can get these paremeters:
 4. animate (boolean) - if you want to automatically change your slides you need to set that parameter to true (default value: false).
 5. animationDelay (number) - if you set the animate parameter to true you can change the delay between each change (set the value in the seconds, default value: 1).
 6. arrows (boolean) - to show the arrows or not (default value: true);
+
+***
+
+## Reinitialize
+
+If you dinamically change the content of slider (for examle: filter slides with category), you need to reinitialize your slider that will update the number of dots and reset current slider-viewport position. It would be like that:
+
+```
+	$(document).click(function(){ // or any other event
+		$('.slide').eq(1).remove(); // change the content
+		$('.slide').eq(2).remove();
+		slider.dotsPrint(); // reinitialize slider
+	});
+```
 
 ***
 
@@ -101,7 +115,7 @@ So your final result would be like that:
 ### JS
 ```
 $(document).ready(function(){
-	let slider3 = new Slider(document.querySelector('.slider'), {
+	let slider = new Slider(document.querySelector('.slider'), {
 		slidesToShow: 3,
 		slidesToChange: 1,
 		dots: true,
